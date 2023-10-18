@@ -1,0 +1,12 @@
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white;
+  opacity: 0.8;
+
+  .spinner {
+    height: 80px;
+    width: 80px;
+  }
+}
