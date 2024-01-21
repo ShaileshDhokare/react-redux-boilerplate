@@ -2,10 +2,12 @@ import {
   USER_LOGIN,
   USER_LOGIN_SUCCESS,
   USER_LOGIN_FAIL,
+  USER_LOGOUT_SUCCESS,
+  USER_LOGOUT_FAIL,
 } from '../../actions/auth/actionTypes';
 
 const initialState = {
-  user: { isloading: false, data: null, error: null },
+  user: { isLoading: false, data: null, error: null },
   isAuthenticated: false,
 };
 
@@ -14,18 +16,30 @@ export default function (state = initialState, action) {
     case USER_LOGIN:
       return {
         ...state,
-        user: { isloading: true, data: null, error: null },
+        user: { isLoading: true, data: null, error: null },
       };
     case USER_LOGIN_SUCCESS:
       return {
         ...state,
-        user: { isloading: false, data: action.payload, error: null },
+        user: { isLoading: false, data: action.payload, error: null },
         isAuthenticated: true,
       };
     case USER_LOGIN_FAIL:
       return {
         ...state,
-        user: { isloading: false, data: null, error: action.error },
+        user: { isLoading: false, data: null, error: action.error },
+      };
+
+    case USER_LOGOUT_SUCCESS:
+      return {
+        ...state,
+        user: { isLoading: false, data: null, error: null },
+        isAuthenticated: false,
+      };
+    case USER_LOGOUT_FAIL:
+      return {
+        ...state,
+        user: { isLoading: false, data: null, error: action.error },
       };
 
     default:

@@ -1,17 +1,19 @@
-import { Provider } from 'react-redux';
-import { RouterProvider } from 'react-router-dom';
-import store from './redux/store';
-
 import 'bootstrap/dist/css/bootstrap.min.css';
-import './styles/global.scss';
+import { useEffect } from 'react';
+import { useDispatch } from 'react-redux';
+import { RouterProvider } from 'react-router-dom';
+import { userProfile } from './redux/actions/user/actions';
 import router from './routes/router';
+import './styles/global.scss';
 
 const App = () => {
-  return (
-    <Provider store={store}>
-      <RouterProvider router={router} />
-    </Provider>
-  );
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+    dispatch(userProfile());
+  }, []);
+
+  return <RouterProvider router={router} />;
 };
 
 export default App;

@@ -1,10 +1,8 @@
 import { combineReducers } from 'redux';
-// import employeeReducer from "./employee/employeeReducer";
-// import authReducer from "./auth/authReducer";
-// import messagesReducer from "./message/messagesReducer";
+import authReducer from './auth/authReducer';
+import userReducer from './user/userReducer';
 
 export default combineReducers({
-  // employee: employeeReducer,
-  // auth: authReducer,
-  // messages: messagesReducer,
+  auth: authReducer,
+  user: userReducer,
 });

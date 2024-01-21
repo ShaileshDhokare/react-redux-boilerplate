@@ -1,0 +1,25 @@
+import { put, call, takeLatest } from 'redux-saga/effects';
+import { USER_PROFILE } from '../../actions/user/actionTypes';
+import {
+  userProfileFail,
+  userProfileSuccess,
+} from '../../actions/user/actions';
+import { userProfileApi } from '../../services/user';
+import { userLoginSuccess } from '../../actions/auth/actions';
+
+export function* userProfile() {
+  try {
+    const { data: userProfile } = yield call(userProfileApi);
+
+    yield put(userProfileSuccess(userProfile));
+    yield put(userLoginSuccess(userProfile));
+  } catch (error) {
+    yield put(userProfileFail(error));
+  }
+}
+
+function* userSaga() {
+  yield takeLatest(USER_PROFILE, userProfile);
+}
+
+export default userSaga;
