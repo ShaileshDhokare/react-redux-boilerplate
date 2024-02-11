@@ -5,6 +5,9 @@ import {
   USER_LOGOUT,
   USER_LOGOUT_SUCCESS,
   USER_LOGOUT_FAIL,
+  USER_REGISTER,
+  USER_REGISTER_SUCCESS,
+  USER_REGISTER_FAIL,
 } from './actionTypes';
 
 export const userLogin = (payload) => {
@@ -44,6 +47,27 @@ export const userLogoutSuccess = (data) => {
 export const userLogoutFail = (error) => {
   return {
     type: USER_LOGOUT_FAIL,
+    error,
+  };
+};
+
+export const userRegister = (payload) => {
+  return {
+    type: USER_REGISTER,
+    payload,
+  };
+};
+
+export const userRegisterSuccess = (data) => {
+  return {
+    type: USER_REGISTER_SUCCESS,
+    payload: data,
+  };
+};
+
+export const userRegisterFail = (error) => {
+  return {
+    type: USER_REGISTER_FAIL,
     error,
   };
 };

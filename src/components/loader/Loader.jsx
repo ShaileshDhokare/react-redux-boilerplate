@@ -1,4 +1,5 @@
 import { Spinner } from 'react-bootstrap';
+import PropTypes from 'prop-types';
 import './loader.scss';
 
 const Loader = ({ show }) => {
@@ -12,6 +13,13 @@ const Loader = ({ show }) => {
       />
     </div>
   ) : null;
+};
+
+Loader.propTypes = {
+  show: PropTypes.bool.isRequired,
+};
+Loader.defaultProps = {
+  show: true,
 };
 
 export default Loader;

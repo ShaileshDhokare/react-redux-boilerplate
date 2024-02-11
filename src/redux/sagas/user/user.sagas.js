@@ -4,7 +4,7 @@ import {
   userProfileFail,
   userProfileSuccess,
 } from '../../actions/user/actions';
-import { userProfileApi } from '../../services/user';
+import { userProfileApi } from '@/services/user';
 import { userLoginSuccess } from '../../actions/auth/actions';
 
 export function* userProfile() {
