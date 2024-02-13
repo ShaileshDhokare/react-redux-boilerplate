@@ -1,11 +1,11 @@
-import { loginUserApi, logoutUserApi } from '@/services/auth';
+import { loginUserApi, logoutUserApi } from '../../../services/auth';
 import { call, put, takeLatest } from 'redux-saga/effects';
 import { registerUserApi } from '../../../services/auth';
 import {
   USER_LOGIN,
   USER_LOGOUT,
   USER_REGISTER,
-} from '../../actions/auth/authActionsTypes';
+} from '../../actions/auth/authActionTypes';
 import {
   userLoginFail,
   userLoginSuccess,

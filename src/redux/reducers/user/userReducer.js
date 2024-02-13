@@ -2,7 +2,7 @@ import {
   USER_PROFILE,
   USER_PROFILE_FAIL,
   USER_PROFILE_SUCCESS,
-} from '../../actions/user/userActionsTypes';
+} from '../../actions/user/userActionTypes';
 
 const initialState = {
   userProfile: { isLoading: false, data: null, error: null },

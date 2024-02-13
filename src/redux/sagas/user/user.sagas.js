@@ -1,5 +1,5 @@
 import { put, call, takeLatest } from 'redux-saga/effects';
-import { USER_PROFILE } from '../../actions/user/userActionsTypes';
+import { USER_PROFILE } from '../../actions/user/userActionTypes';
 import {
   userProfileFail,
   userProfileSuccess,
@@ -14,7 +14,7 @@ export function* userProfile() {
     yield put(userProfileSuccess(userProfile));
     yield put(userLoginSuccess(userProfile));
   } catch (error) {
-    yield put(userProfileFail(error));
+    yield put(userProfileFail(error?.response?.data));
   }
 }
 

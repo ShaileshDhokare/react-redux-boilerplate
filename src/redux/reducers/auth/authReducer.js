@@ -7,7 +7,7 @@ import {
   USER_REGISTER,
   USER_REGISTER_SUCCESS,
   USER_REGISTER_FAIL,
-} from '../../actions/auth/authActionsTypes';
+} from '../../actions/auth/authActionTypes';
 
 const initialState = {
   user: { isLoading: false, data: null, error: null },

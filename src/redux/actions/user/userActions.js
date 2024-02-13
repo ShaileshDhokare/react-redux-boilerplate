@@ -2,7 +2,7 @@ import {
   USER_PROFILE,
   USER_PROFILE_FAIL,
   USER_PROFILE_SUCCESS,
-} from './userActionsTypes';
+} from './userActionTypes';
 
 export const userProfile = (payload) => {
   return {

@@ -8,7 +8,7 @@ import {
   USER_REGISTER,
   USER_REGISTER_SUCCESS,
   USER_REGISTER_FAIL,
-} from './authActionsTypes';
+} from './authActionTypes';
 
 export const userLogin = (payload) => {
   return {
