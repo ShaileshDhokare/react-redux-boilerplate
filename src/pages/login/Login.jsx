@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 import * as Yup from 'yup';
 import FormContainer from '../../components/formContainer/FormContainer';
 import Loader from '../../components/loader/Loader';
-import { userLogin } from '../../redux/actions/auth/actions';
+import { userLogin } from '../../redux/actions/auth/authActions';
 import ErrorMessage from '../../components/errorMessage/ErrorMessage';
 
 const Login = () => {

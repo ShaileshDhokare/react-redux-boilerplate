@@ -7,7 +7,7 @@ import { useForm } from 'react-hook-form';
 import { Link } from 'react-router-dom';
 import * as Yup from 'yup';
 import Loader from '../../components/loader/Loader';
-import { userRegister } from '../../redux/actions/auth/actions';
+import { userRegister } from '../../redux/actions/auth/authActions';
 
 const Register = () => {
   const dispatch = useDispatch();
@@ -67,7 +67,7 @@ const Register = () => {
           {registerError?.data && Array.isArray(registerError.data) && (
             <ul>
               {registerError.data.map(({ path, message }) => (
-                <li>
+                <li key={path}>
                   <b>{path}: </b>
                   {message}
                 </li>

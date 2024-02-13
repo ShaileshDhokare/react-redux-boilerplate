@@ -5,7 +5,7 @@ import {
   USER_LOGIN,
   USER_LOGOUT,
   USER_REGISTER,
-} from '../../actions/auth/actionTypes';
+} from '../../actions/auth/authActionsTypes';
 import {
   userLoginFail,
   userLoginSuccess,
@@ -13,15 +13,15 @@ import {
   userLogoutSuccess,
   userRegisterFail,
   userRegisterSuccess,
-} from '../../actions/auth/actions';
-import { userProfileSuccess } from '../../actions/user/actions';
+} from '../../actions/auth/authActions';
+import { userProfileSuccess } from '../../actions/user/userActions';
 
 export function* userLogin({ payload }) {
   try {
     const { data: user } = yield call(loginUserApi, payload);
 
-    yield put(userLoginSuccess(user.data));
-    yield put(userProfileSuccess(user.data));
+    yield put(userLoginSuccess(user));
+    yield put(userProfileSuccess(user));
   } catch (error) {
     yield put(userLoginFail(error?.response?.data));
   }
@@ -41,8 +41,8 @@ export function* userRegister({ payload }) {
   try {
     const { data: user } = yield call(registerUserApi, payload);
 
-    yield put(userRegisterSuccess(user.data));
-    yield put(userProfileSuccess(user.data));
+    yield put(userRegisterSuccess(user));
+    yield put(userProfileSuccess(user));
   } catch (error) {
     yield put(userRegisterFail(error?.response?.data));
   }

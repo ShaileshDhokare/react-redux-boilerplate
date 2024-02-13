@@ -1,11 +1,11 @@
 import { put, call, takeLatest } from 'redux-saga/effects';
-import { USER_PROFILE } from '../../actions/user/actionTypes';
+import { USER_PROFILE } from '../../actions/user/userActionsTypes';
 import {
   userProfileFail,
   userProfileSuccess,
-} from '../../actions/user/actions';
-import { userProfileApi } from '@/services/user';
-import { userLoginSuccess } from '../../actions/auth/actions';
+} from '../../actions/user/userActions';
+import { userProfileApi } from '../../../services/user';
+import { userLoginSuccess } from '../../actions/auth/authActions';
 
 export function* userProfile() {
   try {

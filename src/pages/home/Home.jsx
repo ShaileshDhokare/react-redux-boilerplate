@@ -5,7 +5,7 @@ const Home = () => {
     <div className='py-5'>
       <Container className='d-flex justify-content-center'>
         <Card className='p-5 d-flex flex-column align-items-center hero-card bg-light w-75'>
-          <h1 className='text-center mb-4'>React Boilerplate</h1>
+          <h1 className='text-center mb-4'>React Redux Boilerplate</h1>
           <p className='text-center mb-4'>
             This is a boilerplate for React Single Page Applications that covers
             all the tooling and functionalities required in production grade
