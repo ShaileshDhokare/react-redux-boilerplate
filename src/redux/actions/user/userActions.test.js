@@ -13,9 +13,8 @@ describe('User Profile Actions', () => {
   it('should create an action to fetch user profile', () => {
     const expectedAction = {
       type: USER_PROFILE,
-      payload: { userId: 123 },
     };
-    expect(userProfile({ userId: 123 })).toEqual(expectedAction);
+    expect(userProfile()).toEqual(expectedAction);
   });
 
   it('should create an action to handle successful user profile fetch', () => {

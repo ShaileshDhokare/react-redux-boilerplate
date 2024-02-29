@@ -1,5 +1,3 @@
-import ErrorMessage from '@/components/errorMessage/ErrorMessage';
-import FormContainer from '@/components/formContainer/FormContainer';
 import { useDispatch, useSelector } from 'react-redux';
 import { yupResolver } from '@hookform/resolvers/yup';
 import { Button, Col, Form, Row, Alert } from 'react-bootstrap';
@@ -8,6 +6,8 @@ import { Link } from 'react-router-dom';
 import * as Yup from 'yup';
 import Loader from '../../components/loader/Loader';
 import { userRegister } from '../../redux/actions/auth/authActions';
+import FormContainer from '../../components/formContainer/FormContainer';
+import ErrorMessage from '../../components/errorMessage/ErrorMessage';
 
 const Register = () => {
   const dispatch = useDispatch();
@@ -28,10 +28,6 @@ const Register = () => {
   const onSubmit = (values) => {
     delete values.confirmPassword;
     dispatch(userRegister(values));
-  };
-
-  const onError = (error) => {
-    console.log('ERROR:::', error);
   };
 
   const schema = Yup.object().shape({
@@ -75,7 +71,7 @@ const Register = () => {
             </ul>
           )}
         </Alert>
-        <Form onSubmit={handleSubmit(onSubmit, onError)}>
+        <Form onSubmit={handleSubmit(onSubmit)}>
           <Form.Group className='my-2' controlId='firstname'>
             <Form.Label>Firstname</Form.Label>
             <Form.Control

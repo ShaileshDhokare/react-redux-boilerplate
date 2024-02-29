@@ -4,10 +4,9 @@ import {
   USER_PROFILE_SUCCESS,
 } from './userActionTypes';
 
-export const userProfile = (payload) => {
+export const userProfile = () => {
   return {
     type: USER_PROFILE,
-    payload,
   };
 };
 

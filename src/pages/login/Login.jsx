@@ -25,10 +25,6 @@ const Login = () => {
     dispatch(userLogin(values));
   };
 
-  const onError = (error) => {
-    console.log('ERROR:::', error);
-  };
-
   const schema = Yup.object().shape({
     username: Yup.string().required().min(6),
     password: Yup.string().required().min(6),
@@ -53,11 +49,11 @@ const Login = () => {
         <Alert className='p-2 my-0' variant='danger' show={!!loginError}>
           {loginError?.message}
         </Alert>
-        <Form onSubmit={handleSubmit(onSubmit, onError)}>
+        <Form onSubmit={handleSubmit(onSubmit)}>
           <Form.Group className='my-2' controlId='email'>
             <Form.Label>Username</Form.Label>
             <Form.Control
-              type='username'
+              type='text'
               placeholder='Enter username'
               {...register('username')}
               isInvalid={errors.username}
@@ -87,7 +83,7 @@ const Login = () => {
         </Form>
         <Row className='py-3'>
           <Col>
-            New Customer? <Link to='/register'>Register</Link>
+            New Customer? <Link to='/register'>Register here</Link>
           </Col>
         </Row>
       </div>

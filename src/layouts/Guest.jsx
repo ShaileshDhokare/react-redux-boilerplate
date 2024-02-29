@@ -1,6 +1,6 @@
-import { useNavigate, Outlet } from 'react-router-dom';
+import React, { useEffect } from 'react';
 import { useSelector } from 'react-redux';
-import { useEffect } from 'react';
+import { Outlet, useNavigate } from 'react-router-dom';
 
 const Guest = () => {
   const { isAuthenticated } = useSelector((state) => state.auth);
