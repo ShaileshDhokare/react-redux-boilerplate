@@ -61,3 +61,7 @@ Starter kit for React project with Redux, Redux-Saga, react-bootstrap, react-rou
     `npm run test:e2e`
     
     Runs end-to-end tests using Cypress in headless mode.
+
+  ## Backend Repository
+
+For the backend of this application, you can use the [Node Express Boilerplate](https://github.com/ShaileshDhokare/node-express-boilerplate) repository.
