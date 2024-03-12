@@ -1,0 +1,16 @@
+{
+  "login": {
+    "statusCode": 200,
+    "body": {
+      "message": "User has been successfully logged in.",
+      "data": {
+        "userId": 1,
+        "name": "John Doe",
+        "firstname": "John",
+        "lastname": "Doe",
+        "username": "jdoe",
+        "email": "john.doe@test.com"
+      }
+    }
+  }
+}
