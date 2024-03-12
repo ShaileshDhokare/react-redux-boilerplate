@@ -8,6 +8,9 @@ Starter kit for React project with Redux, Redux-Saga, react-bootstrap, react-rou
 - **Redux-Saga**: Handle side effects and asynchronous actions effortlessly with Redux-Saga.
 - **React-Bootstrap**: Utilize pre-designed, responsive UI components from React-Bootstrap to expedite your development process.
 - **React-Router**: Implement routing and navigation seamlessly with React-Router.
+- **Axios**: Simplify HTTP requests and responses handling with Axios, a promise-based HTTP client.
+- **Sass**: Leverage the power of Sass for efficient and maintainable styling of your React components.
+- **React Hook Form**: Simplify form management and validation with React Hook Form, a lightweight and flexible form library.
 - **Jest and React-Testing-Library**: Ensure code quality and reliability with comprehensive unit and integration tests using Jest and React-Testing-Library.
 - **Vite**: Experience rapid development and hot module replacement with Vite, the next-generation frontend tooling.
 - **Cypress**: Automate end-to-end testing and ensure the functionality and performance of your application with Cypress.
